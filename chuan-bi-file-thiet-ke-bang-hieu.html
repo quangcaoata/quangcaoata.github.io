@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Chuẩn bị file thiết kế gửi xưởng làm bảng hiệu: Những lỗi khiến phải làm lại</title>
+<meta name="description" content="Khi chuẩn bị mở cửa hàng hoặc cải tạo mặt bằng, khâu sản xuất bảng hiệu thường bị chậm tiến độ chỉ vì file thiết kế không đủ điều kiện gia công. Rất nhiều…">
+<link rel="canonical" href="https://quangcaoata.github.io/chuan-bi-file-thiet-ke-bang-hieu.html">
+<style>body{font-family:Arial,Helvetica,sans-serif;max-width:820px;margin:0 auto;padding:24px 16px;line-height:1.6;color:#1a1a1a}h1{font-size:30px;line-height:1.25;margin:0 0 12px}h2{font-size:22px;margin-top:32px;color:#c8102e}h3{font-size:18px}a{color:#c8102e}table{border-collapse:collapse;width:100%;display:block;overflow-x:auto}th,td{border:1px solid #ccc;padding:8px;text-align:left}hr{border:0;border-top:1px solid #ccc;margin:32px 0}</style>
+</head>
+<body>
+<p><a href="/">← Trang chủ</a></p>
+<h1>Chuẩn bị file thiết kế gửi xưởng làm bảng hiệu: Những lỗi khiến phải làm lại</h1>
+<p>Khi chuẩn bị mở cửa hàng hoặc cải tạo mặt bằng, khâu sản xuất bảng hiệu thường bị chậm tiến độ chỉ vì file thiết kế không đủ điều kiện gia công. Rất nhiều bản vẽ nhìn bắt mắt trên màn hình điện thoại hoặc máy tính, nhưng khi chuyển qua hệ thống máy móc nhà xưởng lại phát sinh hàng loạt lỗi kỹ thuật.</p>
+<p>Nắm rõ các nguyên tắc chuẩn bị file giúp người thiết kế tự do và chủ cửa hàng tiết kiệm thời gian, tránh việc phát sinh chi phí tháo dỡ hoặc chỉnh sửa không đáng có.</p>
+<h2>Sự khác biệt giữa file vector và file ảnh khi cắt chữ</h2>
+<p>Máy cắt laser và máy CNC hoạt động dựa trên các đường dẫn hình học (vector paths) nối giữa các điểm nút (anchor points). Trục cắt của máy sẽ di chuyển theo đúng đường viền vector để cắt đứt vật liệu mica, inox, alu hay formex.</p>
+<p>File ảnh (raster) như JPG, PNG hay BMP chỉ là tập hợp các điểm ảnh vuông (pixels). Dù bạn có phóng to ảnh lên bao nhiêu lần, máy cắt cũng không thể nhận diện được đâu là đường viền biên để đưa mũi dao hay tia laser vào gia công.</p>
+<ul><li>Ưu điểm của file vector: Giữ nguyên độ sắc nét ở mọi kích thước phóng to hay thu nhỏ, dung lượng nhẹ, chứa dữ liệu đường cong để máy móc đọc trực tiếp. Định dạng chuẩn thường là AI, EPS, CDR, DXF hoặc PDF dạng vector.</li><li>Nhược điểm của file ảnh: Bị vỡ hạt khi phóng lớn, không có tọa độ đường viền cho máy cắt.</li><li>Khi nào dùng file ảnh: File ảnh chỉ nên dùng cho các phần in ấn đồ họa kỹ thuật số khổ lớn, tranh dán trang trí hoặc bảng hiệu bạt hiflex.</li><li>Khi nào bắt buộc dùng file vector: Mọi chi tiết uốn nổi, cắt logo 3D, cắt chữ mica, phay rãnh alu đều bắt buộc phải xuất từ file vector.</li></ul>
+<h2>Quên chuyển font chữ thành nét (Create Outlines)</h2>
+<p>Lỗi phổ biến khi gửi file thiết kế chứa chữ là người tạo file quên rã phông (chuyển chữ thành đường nét vector).</p>
+<p>Mỗi máy tính cài đặt các bộ font chữ khác nhau. Nếu máy tính ở xưởng không có sẵn font chữ bạn dùng, phần mềm đồ họa sẽ tự động thay thế bằng một font chữ mặc định. Kết quả là tỷ lệ chữ bị sai lệch hoàn toàn, chữ bị tràn dòng, mất dấu tiếng Việt hoặc biến dạng bố cục.</p>
+<p>Thao tác khắc phục rất nhanh chóng:</p>
+<ul><li>Trong Adobe Illustrator: Chọn toàn bộ văn bản rồi bấm tổ hợp phím Ctrl + Shift + O (hoặc vào menu Type &gt; Create Outlines).</li><li>Trong CorelDRAW: Chọn văn bản và bấm tổ hợp phím Ctrl + Q (Convert to Curves).</li></ul>
+<p>Tuy nhiên, bạn nên lưu ý: Sau khi đã rã phông, chữ đã biến thành các hình khối vector và không thể gõ lại nội dung văn bản. Vì vậy, bạn nên lưu riêng một file gốc còn giữ font chữ sống để tiện chỉnh sửa khi cần, và một file đã rã phông hoàn toàn để gửi sang xưởng sản xuất.</p>
+<h2>Hệ màu in ấn và việc chọn mã màu vật liệu thực tế</h2>
+<p>Nhiều người thắc mắc vì sao màu sắc bảng hiệu thực tế lại tối hơn hoặc khác so với bản vẽ phối cảnh. Nguyên nhân nằm ở sự khác biệt giữa màu hiển thị và vật liệu thực tế.</p>
+<p>Đối với các hạng mục in decal hay in bạt ngoài trời, file cần được thiết lập ở hệ màu CMYK ngay từ đầu. Hệ màu RGB dùng cho màn hình kỹ thuật số có dải màu phát sáng rất rộng, trong khi máy in 4 màu mực không thể tái hiện được những tông màu quá rực rỡ như xanh neon hay cam phát quang.</p>
+<p>Đặc biệt, trong quá trình chuẩn bị file <a href="https://quangcaoata.com/lam-bang-hieu/">làm bảng hiệu quảng cáo</a>, việc phân biệt màu in và mã màu vật tư cứng là yếu tố then chốt:</p>
+<ul><li>Chữ mica và nền alu không được tạo nên bằng cách đổ màu tùy ý từ thanh công cụ phần mềm.</li><li>Tấm mica hay tấm alu được nhà máy đúc sẵn theo từng mã màu cố định (ví dụ mã màu alu Alcorest, mã mica ChoChen hay mica FS).</li><li>Bạn nên tra cứu bảng mã màu thực tế của nhà sản xuất để gán trực tiếp mã màu vào ghi chú bản vẽ, thay vì chỉ hút màu tương đối trên màn hình.</li></ul>
+<p>Khi gửi file sang xưởng Quảng Cáo ATA, việc chú thích rõ từng mã vật tư kèm theo file thiết kế sẽ giúp bộ phận kỹ thuật lựa chọn đúng phôi vật liệu mà không phải chờ đợi xác nhận lại nhiều lần.</p>
+<h2>Ghi kích thước thực tế, tỷ lệ và độ phân giải ảnh in khổ lớn</h2>
+<p>Nhiều file gửi đến xưởng chỉ vẽ một khung hình chữ nhật mà không ghi kích thước thật, hoặc để kích thước ngẫu nhiên tính bằng pixel. Bản vẽ thi công cần được quy chuẩn rõ ràng về đơn vị đo lường cơ khí là milimet (mm) hoặc centimet (cm).</p>
+<p>Nếu thiết kế theo tỷ lệ thu nhỏ (chẳng hạn 1:10 do file quá nặng), bạn cần ghi chú thật rõ tỷ lệ đó ngay trên artboard để thợ phóng đúng kích thước thật khi xuất file sản xuất. Ngoài ra, độ phân giải ảnh (DPI) cũng cần đặt hợp lý theo khoảng cách quan sát để tránh làm file quá nặng hoặc bị nhòe hình:</p>
+<table><tr><th>Khổ bảng hiệu thực tế</th><th>Khoảng cách quan sát phổ biến</th><th>Độ phân giải ảnh khuyến nghị (DPI)</th><th>Ứng dụng thường gặp</th></tr><tr><td>Dưới 1 mét</td><td>Dưới 1 mét</td><td>200 - 300 DPI</td><td>Bảng tên công ty, tem nhãn mica, menu quầy bar</td></tr><tr><td>Từ 1 đến 3 mét</td><td>Từ 2 đến 5 mét</td><td>100 - 150 DPI</td><td>Hộp đèn hút nổi, backdrop sự kiện, vách logo lễ tân</td></tr><tr><td>Trên 3 mét</td><td>Trên 5 mét</td><td>72 - 100 DPI</td><td>Bảng hiệu mặt tiền ngoài trời, pano bạt tấm lớn</td></tr></table>
+<p>Đặt độ phân giải quá cao (như 300 DPI cho một tấm pano dài hàng chục mét) sẽ khiến dung lượng tệp phình to hàng gigabyte, làm máy in dễ bị gián đoạn bộ nhớ mà mắt thường nhìn từ xa cũng không phân biệt được hạt mực. Ngược lại, đặt dưới 72 DPI sẽ khiến các chi tiết in ngoài trời bị vỡ hạt nặng nề.</p>
+<h2>Xử lý ra sao khi chỉ có file logo mờ hoặc chất lượng thấp?</h2>
+<p>Trường hợp rất hay gặp là chủ cửa hàng chỉ giữ lại hình ảnh logo chụp từ màn hình điện thoại hoặc ảnh tải từ mạng xã hội có độ phân giải rất thấp.</p>
+<p>Đối với việc in ấn tạm thời ở kích thước nhỏ, bạn có thể tăng nét bằng các bộ lọc hình ảnh. Tuy nhiên, nếu dùng để gia công chữ nổi bằng kim loại hay mica, bắt buộc phải có đường path chuẩn xác.</p>
+<ul><li>Nhược điểm của tính năng dò tự động (Image Trace): Thuật toán dò tự động của phần mềm thường sinh ra hàng ngàn điểm neo (node) zíc zắc không thẳng hàng, làm đường cắt của máy CNC bị sần sùi, gợn sóng và lưỡi dao dễ bị rung gãy.</li><li>Giải pháp đúng kỹ thuật: Bạn nên dùng công cụ Pen tool để đồ lại thủ công từng đường cong và góc nhọn của logo. Nếu chi tiết quá phức tạp, hãy tìm lại file vector gốc từ các tài liệu thương hiệu cũ trước khi quyết định vẽ lại.</li></ul>
+<h2>Quy cách đặt tên file và gửi file đến xưởng</h2>
+<p>Một file thiết kế dù chuẩn chỉnh đến đâu nhưng đặt tên thiếu khoa học cũng dễ dẫn tới sự cố nhầm lẫn phiên bản sản xuất. Bạn nên đặt tên file bao gồm: tên công trình, hạng mục thi công, kích thước dài x cao và phiên bản chốt cuối cùng.</p>
+<p>Ví dụ: `BangHieu_TiemBanhAnAn_3000x1200mm_BanChot.pdf`.</p>
+<p>Bộ hồ sơ gửi xưởng nên đóng gói thành một thư mục bao gồm:</p>
+<ul><li>File vector đã rã phông hoàn chỉnh (AI, CDR hoặc PDF).</li><li>File ảnh xem trước (JPG hoặc PNG) để bộ phận sản xuất đối chiếu hình dáng tổng thể.</li><li>File ảnh gốc liên kết (nếu có dùng ảnh chụp đặt trong file vector) và ghi chú rõ mã màu alu, độ dày mica dự kiến.</li></ul>
+<p>Trước khi tiến hành gia công lắp đặt thực tế, bạn cũng nên trao đổi trước với cơ quan quản lý địa phương hoặc ban quản lý tòa nhà về các quy định chung liên quan đến kích thước bảng hiệu, khoảng lùi hành lang và an toàn treo gắn để tránh trường hợp phải tháo dỡ sau khi hoàn thiện.</p>
+<hr>
+<p><b>Quảng Cáo ATA</b> (Công ty TNHH Sản Xuất và Dịch Vụ ATA)</p>
+<ul><li>Địa chỉ: 9/9b Tân Thành, phường Tân Phú, TP. Hồ Chí Minh</li><li>Hotline: 0879 288 852</li><li>Email: cskh@quangcaoata.com</li><li>Website: <a href="https://quangcaoata.com/">https://quangcaoata.com/</a></li></ul>
+</body>
+</html>
